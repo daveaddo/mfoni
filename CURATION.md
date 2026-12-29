@@ -26,3 +26,7 @@ For every future batch, compare both filenames (regardless of extension or enhan
 ### Additional batch
 
 Received 8 photos; skipped 1 already-displayed duplicate (`163A0023.webp`), reused 2 unpublished JPG assets (`IMG_6584.jpg`, `DSC07960.jpg`), and added 5 new WebP assets. Current category totals: People 4, Places 21, Moments 14 (39 unique displayed photographs). The homepage selection remains unchanged.
+
+### Additional batch
+
+Received 9 photographs. Reused the existing unpublished `IMG_3251.jpg` instead of uploading a second copy, and added 8 new files. The two Ghana JPEGs have private EXIF/XMP/IPTC metadata removed from the website copies without changing the decoded pixels. Gallery counts: People 4, Places 28, Moments 16 (48 unique displayed photographs). Homepage and About portrait remain unchanged.
