@@ -100,3 +100,12 @@ body:has(.site-nav) .photo:nth-child(n){margin-top:0}
   #home .intro .category-links a{padding:8px 0 10px}
   #home .work{padding-bottom:52px}
 }
+
+/* Desktop bio: keep the portrait and short introduction in a compact composition. */
+@media(min-width:701px){
+  #home .about{padding-bottom:80px}
+  #home .about-layout{max-width:860px;margin:0 auto;grid-template-columns:minmax(0,320px) minmax(0,460px);gap:clamp(28px,4vw,56px);align-items:center;justify-content:center}
+  #home .about-image{display:block;width:100%;max-width:320px;height:auto;aspect-ratio:2/3;object-fit:contain;justify-self:center}
+  #home .about-copy{padding:0;min-width:0}
+  #home .about-copy p{max-width:33ch;margin:0;font-size:clamp(22px,2vw,30px);line-height:1.45;letter-spacing:-.035em}
+}
