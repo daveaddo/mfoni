@@ -15,7 +15,7 @@
 11. **By the water** — `Places/IMG_6285.jpg`
 12. **Details** — `Places/DSC08092.jpg`
 
-The contact form is hidden until a form service is connected. For now, visitors are directed to the existing Instagram profile to inquire. The About section uses the dedicated portrait `images/behind-the-lens.webp`, separate from the category galleries.
+The contact form uses the supplied Formspree endpoint. Visitors can also inquire via Instagram; the recipient email is configured privately in Formspree. The About section uses the dedicated portrait `images/behind-the-lens.webp`, separate from the category galleries.
 
 ## Gallery expansion — December 29, 2026
 

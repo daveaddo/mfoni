@@ -247,20 +247,45 @@ document.getElementById("year").textContent =
   new Date().getFullYear();
 
 
-// CONTACT FORM
-// We'll connect Formspree in the next phase.
-
+// CONTACT FORM — Formspree, with native HTML POST as the no-JavaScript fallback.
 const form = document.getElementById("contact-form");
+const submitButton = form.querySelector('button[type="submit"]');
+const formStatus = form.querySelector(".form-status");
 
-form.addEventListener("submit", event => {
-  if (!form.action || form.action === window.location.href) {
-    event.preventDefault();
+form.addEventListener("submit", async event => {
+  event.preventDefault();
+  if (submitButton.disabled || !form.reportValidity()) return;
 
-    form.querySelector(".form-status").textContent =
-      "Form preview only — connect Formspree to receive inquiries.";
+  const payload = new FormData(form);
+  submitButton.disabled = true;
+  submitButton.textContent = "Sending…";
+  form.setAttribute("aria-busy", "true");
+  formStatus.dataset.state = "pending";
+  formStatus.textContent = "Sending your inquiry…";
+
+  const controller = new AbortController();
+  const timeout = setTimeout(() => controller.abort(), 15000);
+  try {
+    const response = await fetch(form.action, {
+      method: "POST",
+      body: payload,
+      headers: { Accept: "application/json" },
+      signal: controller.signal
+    });
+    if (!response.ok) throw new Error("Submission not accepted");
+    form.reset();
+    formStatus.dataset.state = "success";
+    formStatus.textContent = "Thanks for reaching out! Your inquiry was sent.";
+  } catch {
+    formStatus.dataset.state = "error";
+    formStatus.textContent = "We couldn't confirm your inquiry was sent. Please try again or message me on Instagram.";
+  } finally {
+    clearTimeout(timeout);
+    submitButton.disabled = false;
+    submitButton.textContent = "Send inquiry";
+    form.removeAttribute("aria-busy");
   }
 });
-
 
 // IMAGE ERROR CHECKING
 
