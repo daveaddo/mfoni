@@ -78,3 +78,25 @@ body:has(.site-nav) .photo:nth-child(n){margin-top:0}
   .lightbox .lightbox-prev{left:3px}
   .lightbox .lightbox-next{right:3px}
 }
+
+/* Compact one-line homepage headline and gallery navigation. */
+#home .intro{padding-bottom:34px}
+#home .intro h1{font-size:clamp(17px,6.6vw,116px);white-space:nowrap;letter-spacing:-.065em;line-height:1.1;margin:34px 0 24px}
+#home .intro .category-links{grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin:0;padding-top:0;border-top:0}
+#home .intro .category-links a{font-size:clamp(15px,2vw,28px);padding:12px 0}
+#home .work{padding-bottom:90px}
+.contact-direct{grid-template-columns:1fr;gap:0}
+.contact-direct .contact-note{max-width:550px}
+[hidden]{display:none!important}
+.lightbox img,.viewer img{touch-action:pan-y pinch-zoom}
+::selection{background:#d9d9d4;color:#171717}
+.viewer .viewer-controls{display:flex;align-items:center;justify-content:space-between;width:100%;gap:14px;margin-top:10px}
+.viewer .viewer-controls button{position:static;font-size:13px;min-height:44px;padding:8px}
+.viewer .viewer-controls p{margin:0;text-align:center}
+@media(max-width:700px){
+  #home .intro{padding-bottom:20px}
+  #home .intro h1{font-size:clamp(17px,6.6vw,44px);margin:14px 0 16px}
+  #home .intro .category-links{gap:14px}
+  #home .intro .category-links a{padding:8px 0 10px}
+  #home .work{padding-bottom:52px}
+}

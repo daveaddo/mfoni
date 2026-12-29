@@ -15,7 +15,7 @@
 11. **By the water** — `Places/IMG_6285.jpg`
 12. **Details** — `Places/DSC08092.jpg`
 
-The contact form is still a preview and does not send messages. Connect a form service before launch. The About section uses the dedicated portrait `images/behind-the-lens.webp`, separate from the category galleries.
+The contact form is hidden until a form service is connected. For now, visitors are directed to the existing Instagram profile to inquire. The About section uses the dedicated portrait `images/behind-the-lens.webp`, separate from the category galleries.
 
 ## Gallery expansion — December 29, 2026
 
@@ -30,3 +30,7 @@ Received 8 photos; skipped 1 already-displayed duplicate (`163A0023.webp`), reus
 ### Additional batch
 
 Received 9 photographs. Reused the existing unpublished `IMG_3251.jpg` instead of uploading a second copy, and added 8 new files. The two Ghana JPEGs have private EXIF/XMP/IPTC metadata removed from the website copies without changing the decoded pixels. Gallery counts: People 4, Places 28, Moments 16 (48 unique displayed photographs). Homepage and About portrait remain unchanged.
+
+### Portfolio refinement
+
+Moved the baseball spectator and wedding hands from Moments to People (rather than duplicating either image). Category totals: People 6, Places 28, Moments 14; 48 unique gallery photographs. Selected homepage 12 unchanged. Added image dimensions and decoding hints, touch gallery navigation, favicon and social preview metadata.

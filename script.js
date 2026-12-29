@@ -103,6 +103,9 @@ const cards = photos.map((photo, index) => `
       src="${photo.src}"
       alt="${photo.alt}"
       loading="${index < 2 ? "eager" : "lazy"}"
+      width="${photo.ratio.split("/")[0]}" height="${photo.ratio.split("/")[1]}"
+      decoding="async"
+      ${index === 0 ? 'fetchpriority="high"' : ""}
       style="--ratio:${photo.ratio}"
     >
 
@@ -193,6 +196,7 @@ dialog.querySelector(".lightbox-next").onclick = () => {
   showPhoto(active + 1);
 };
 
+installPhotoSwipe(dialog, () => showPhoto(active - 1), () => showPhoto(active + 1));
 
 // CLOSE WHEN CLICKING OUTSIDE IMAGE
 
