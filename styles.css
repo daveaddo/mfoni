@@ -6,3 +6,50 @@
 .category-links a:hover{opacity:.5}
 .category-links a span{font-size:.65em;font-weight:400}
 @media(max-width:700px){.category-links{grid-template-columns:1fr;gap:8px;margin-top:40px}}
+
+
+/* Mobile spacing: keep photographs in a continuous, full-width sequence. */
+.menu-toggle,.submit-button{color:var(--ink)}
+@media(max-width:700px){
+  .site-header{height:64px}
+  .nav{top:64px;padding-top:14px;padding-bottom:18px;gap:0}
+  .nav a{padding:12px 0;width:100%}
+  .menu-toggle{min-height:44px}
+  #home .intro{padding:24px 6% 36px}
+  #home .intro h1{font-size:clamp(40px,12vw,64px);margin:36px 0 20px;line-height:1.02}
+  .intro-bottom{gap:16px}
+  .down-link{display:inline-flex;align-items:center;gap:14px;padding-bottom:6px}
+  .down-link span{margin-left:0;font-variant-emoji:text}
+  .section-head{padding:16px 0 20px}
+  .gallery{grid-template-columns:minmax(0,1fr);gap:26px}
+  .gallery .photo-card:nth-child(n){grid-column:1/-1;margin-top:0}
+  .photo-card figcaption{padding-top:8px;font-size:10px}
+  .category-links{margin:32px 0 24px;padding-top:12px;gap:0}
+  .category-links a{padding:14px 0}
+  .work-footer{margin:24px 0 52px;padding-top:16px}
+  .about,.contact{padding-bottom:52px}
+  .about-layout,.contact-layout{gap:24px}
+  .about-copy{padding-top:0}
+  .about-copy p{margin:12px 0}
+  .contact-lead{margin:0 0 16px;font-size:clamp(42px,11vw,64px)}
+  .contact-note{margin:0 0 8px}
+  .form-field{padding:16px 0}
+  .form-field label{margin-bottom:12px}
+  .footer{padding:24px 6%;gap:12px}
+  .category-links a span,.submit-button span{font-variant-emoji:text}
+
+  /* Category pages use their own inline styles; these selectors override
+     the inherited fixed header height and oversized mobile section margins. */
+  .site-header:has(.site-nav){height:auto;min-height:64px;padding:16px 6%;gap:14px;align-items:flex-start;flex-direction:column}
+  .site-header .site-nav{gap:8px 16px;width:100%;align-items:center}
+  .site-header .site-nav a{line-height:1.5;padding:4px 0}
+  body:has(.site-nav) main{padding:0 6% 48px}
+  body:has(.site-nav) .intro{padding:28px 0 28px}
+  body:has(.site-nav) .intro h1{font-size:clamp(52px,15vw,88px);margin:16px 0 16px}
+  body:has(.site-nav) .intro p{margin:0}
+  body:has(.site-nav) .gallery-grid{grid-template-columns:minmax(0,1fr);gap:26px}
+  body:has(.site-nav) .photo:nth-child(n){margin-top:0}
+  body:has(.site-nav) .photo span{margin-top:8px}
+  body:has(.site-nav) .back{margin-top:32px}
+  body:has(.site-nav) footer{padding:22px 6%}
+}
