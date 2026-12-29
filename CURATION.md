@@ -15,7 +15,7 @@
 11. **By the water** — `Places/IMG_6285.jpg`
 12. **Details** — `Places/DSC08092.jpg`
 
-The contact form is still a preview and does not send messages. Connect a form service before launch. The About portrait remains a placeholder.
+The contact form is still a preview and does not send messages. Connect a form service before launch. The About section uses the dedicated portrait `images/behind-the-lens.webp`, separate from the category galleries.
 
 ## Gallery expansion — December 29, 2026
 
