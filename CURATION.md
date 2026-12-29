@@ -22,3 +22,7 @@ The contact form is still a preview and does not send messages. Connect a form s
 Added 20 distinct photographs to the category galleries. Reused 6 already-stored JPG assets rather than uploading duplicate WebP versions, and added 14 new WebP assets. Gallery counts: People 4, Places 16, Moments 12.
 
 For every future batch, compare both filenames (regardless of extension or enhancement suffix) and visual content against **all** existing assets and against the other incoming photos. Reuse the existing file for a matching unpublished image; never add it a second time if already displayed. Keep the homepage curated separately.
+
+### Additional batch
+
+Received 8 photos; skipped 1 already-displayed duplicate (`163A0023.webp`), reused 2 unpublished JPG assets (`IMG_6584.jpg`, `DSC07960.jpg`), and added 5 new WebP assets. Current category totals: People 4, Places 21, Moments 14 (39 unique displayed photographs). The homepage selection remains unchanged.
