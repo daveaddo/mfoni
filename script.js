@@ -2,88 +2,88 @@
 
 const photos = [
   {
-    src: "images/163A0630.jpg",
-    title: "Last light",
-    category: "MOMENTS",
-    ratio: "1800/1200",
-    alt: "A person watching the sun set over the water"
+    "src": "images/IMG_5953.jpg",
+    "title": "After the rain",
+    "category": "MOMENTS",
+    "ratio": "1800/1200",
+    "alt": "Umbrella-carrying pedestrians on a rain-soaked Japanese street illuminated by neon signs"
   },
   {
-    src: "images/IMG_3264.jpg",
-    title: "Through the arches",
-    category: "PLACES",
-    ratio: "1800/1200",
-    alt: "A curved timber walkway framing a tree-lined path"
+    "src": "images/DSC08096.jpg",
+    "title": "Reflections",
+    "category": "PLACES",
+    "ratio": "1800/1200",
+    "alt": "Golden evening light reflected in a pool beside a modern architectural facade"
   },
   {
-    src: "images/DSC09766.jpg",
-    title: "In the frame",
-    category: "PEOPLE",
-    ratio: "1200/1800",
-    alt: "A candid portrait"
+    "src": "images/DSC09525.webp",
+    "title": "Beneath the veil",
+    "category": "PEOPLE",
+    "ratio": "1536/1024",
+    "alt": "Black-and-white wedding portrait of a couple beneath a veil"
   },
   {
-    src: "images/IMG_5953.jpg",
-    title: "After the rain",
-    category: "MOMENTS",
-    ratio: "1800/1200",
-    alt: "An illuminated Japanese street on a rainy evening"
+    "src": "images/DSC09758.jpg",
+    "title": "Open air",
+    "category": "MOMENTS",
+    "ratio": "1800/1200",
+    "alt": "A paraglider in flight above vivid blue ocean"
   },
   {
-    src: "images/DSC09219.jpg",
-    title: "Small gestures",
-    category: "MOMENTS",
-    ratio: "1800/1200",
-    alt: "An intimate wedding detail"
+    "src": "images/IMG_6584.jpg",
+    "title": "A window on the coast",
+    "category": "PLACES",
+    "ratio": "1800/1200",
+    "alt": "Winding coastal road and rocky headland framed by a dark window"
   },
   {
-    src: "images/DSC08057.jpg",
-    title: "Under glass",
-    category: "PLACES",
-    ratio: "1800/1200",
-    alt: "A lush conservatory interior"
+    "src": "images/IMG_3264.jpg",
+    "title": "Through the arches",
+    "category": "PLACES",
+    "ratio": "1800/1200",
+    "alt": "Circular wooden arches framing a sunlit pathway"
   },
   {
-    src: "images/DSC09758.jpg",
-    title: "Open air",
-    category: "MOMENTS",
-    ratio: "1800/1200",
-    alt: "A paraglider above the ocean"
+    "src": "images/DSC07727.jpg",
+    "title": "Encounter",
+    "category": "PEOPLE",
+    "ratio": "1200/1800",
+    "alt": "Person in a blue suit surrounded by soap bubbles"
   },
   {
-    src: "images/DSC07982.jpg",
-    title: "In bloom",
-    category: "PLACES",
-    ratio: "1800/1200",
-    alt: "A butterfly resting on orange blossoms"
+    "src": "images/DSC_1339.jpg",
+    "title": "The passage",
+    "category": "PLACES",
+    "ratio": "1200/1800",
+    "alt": "Wooden walkway through a stone arch toward green hills"
   },
   {
-    src: "images/DSC07727.jpg",
-    title: "Encounter",
-    category: "PEOPLE",
-    ratio: "1200/1800",
-    alt: "A portrait in natural light"
+    "src": "images/IMG_6098.webp",
+    "title": "Lantern light",
+    "category": "MOMENTS",
+    "ratio": "1536/1024",
+    "alt": "Colorful Japanese paper lanterns suspended inside a restaurant"
   },
   {
-    src: "images/DSC08096.jpg",
-    title: "Reflections",
-    category: "PLACES",
-    ratio: "1800/1200",
-    alt: "A reflective walkway in evening light"
+    "src": "images/DSC07982.jpg",
+    "title": "In bloom",
+    "category": "PLACES",
+    "ratio": "1800/1200",
+    "alt": "Orange butterfly resting on vivid orange flowers"
   },
   {
-    src: "images/IMG_6285.jpg",
-    title: "By the water",
-    category: "PLACES",
-    ratio: "1800/1200",
-    alt: "A quiet canal in Japan"
+    "src": "images/DSC06699.webp",
+    "title": "Above the city",
+    "category": "PEOPLE",
+    "ratio": "1536/1024",
+    "alt": "Person seated on a rooftop ledge overlooking a city"
   },
   {
-    src: "images/DSC08092.jpg",
-    title: "Details",
-    category: "PLACES",
-    ratio: "1800/1200",
-    alt: "A colorful orchid in close-up"
+    "src": "images/DSC09846.webp",
+    "title": "Between sea and sky",
+    "category": "MOMENTS",
+    "ratio": "1536/1024",
+    "alt": "Black-and-white seascape with a helicopter above a cargo ship"
   }
 ];
 

@@ -2,18 +2,18 @@
 
 12 selected photographs, ordered as displayed on the homepage. The image library is under `images/`. The homepage stays at 12 selected photographs; the individual category galleries contain the broader portfolio.
 
-1. **Last light** — `Moments/163A0630.jpg`
-2. **Through the arches** — `Places/IMG_3264.jpg`
-3. **In the frame** — `People/DSC09766.jpg`
-4. **After the rain** — `Moments/IMG_5953.jpg`
-5. **Small gestures** — `Moments/DSC09219.jpg`
-6. **Under glass** — `Places/DSC08057.jpg`
-7. **Open air** — `Moments/DSC09758.jpg`
-8. **In bloom** — `Places/DSC07982.jpg`
-9. **Encounter** — `People/DSC07727.jpg`
-10. **Reflections** — `Places/DSC08096.jpg`
-11. **By the water** — `Places/IMG_6285.jpg`
-12. **Details** — `Places/DSC08092.jpg`
+1. **After the rain** — `Moments/IMG_5953.jpg`
+2. **Reflections** — `Places/DSC08096.jpg`
+3. **Beneath the veil** — `People/DSC09525.webp`
+4. **Open air** — `Moments/DSC09758.jpg`
+5. **A window on the coast** — `Places/IMG_6584.jpg`
+6. **Through the arches** — `Places/IMG_3264.jpg`
+7. **Encounter** — `People/DSC07727.jpg`
+8. **The passage** — `Places/DSC_1339.jpg`
+9. **Lantern light** — `Moments/IMG_6098.webp`
+10. **In bloom** — `Places/DSC07982.jpg`
+11. **Above the city** — `People/DSC06699.webp`
+12. **Between sea and sky** — `Moments/DSC09846.webp`
 
 The contact form uses the supplied Formspree endpoint. Visitors can also inquire via Instagram; the recipient email is configured privately in Formspree. The About section uses the dedicated portrait `images/behind-the-lens.webp`, separate from the category galleries.
 
@@ -34,3 +34,7 @@ Received 9 photographs. Reused the existing unpublished `IMG_3251.jpg` instead o
 ### Portfolio refinement
 
 Moved the baseball spectator and wedding hands from Moments to People (rather than duplicating either image). Category totals: People 6, Places 28, Moments 14; 48 unique gallery photographs. Selected homepage 12 unchanged. Added image dimensions and decoding hints, touch gallery navigation, favicon and social preview metadata.
+
+### Quality-first editorial ordering
+
+Reviewed all 48 displayed photographs visually and reordered each complete category gallery for composition, image quality, visual variety, and storytelling. Refreshed the 12-photo homepage selection from across those galleries, with complementary pairs and a balanced mix of Moments (4), Places (5), People (3). No images removed or uploaded and no duplicate gallery entries added. Behind the Lens portrait remains separate.
