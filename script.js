@@ -91,7 +91,7 @@ const photos = [
 
 const gallery = document.getElementById("gallery");
 
-gallery.innerHTML = photos.map((photo, index) => `
+const cards = photos.map((photo, index) => `
   <figure
     class="photo-card"
     tabindex="0"
@@ -114,7 +114,20 @@ gallery.innerHTML = photos.map((photo, index) => `
       </span>
     </figcaption>
   </figure>
-`).join("");
+`);
+
+// Equal-height rows on larger screens; each photo retains its original ratio.
+// On small screens CSS stacks the same cards in their original order.
+const aspect = photo => {
+  const [w, h] = photo.ratio.split("/").map(Number);
+  return w / h;
+};
+const rows = [];
+for (let i = 0; i < photos.length; i += 2) {
+  const right = photos[i + 1];
+  rows.push(`<div class="gallery-row" style="--left:${aspect(photos[i])}fr;--right:${right ? aspect(right) : 1}fr">${cards.slice(i, i + 2).join("")}</div>`);
+}
+gallery.innerHTML = rows.join("");
 
 
 // FULLSCREEN PHOTO VIEWER
