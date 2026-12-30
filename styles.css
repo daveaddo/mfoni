@@ -116,3 +116,16 @@ body:has(.site-nav) .photo:nth-child(n){margin-top:0}
 .form-status{min-height:1.5em;margin-top:12px;line-height:1.5;color:var(--muted)}
 .form-status[data-state="success"]{color:#386344}
 .form-status[data-state="error"]{color:#8a4336}
+
+/* A substantive bio with a distinct introduction and readable body text. */
+#home .about-copy .about-intro{font-size:clamp(24px,2.2vw,32px);line-height:1.25;letter-spacing:-.04em;margin:0 0 22px;max-width:28ch;color:var(--ink)}
+#home .about-copy p:not(.about-intro){font-size:17px;line-height:1.65;letter-spacing:0;margin:0 0 16px;max-width:48ch;color:#565652}
+#home .about-copy p:last-child{margin-bottom:0}
+@media(min-width:701px){
+  #home .about .section-head h2{width:100%;max-width:836px;margin-inline:auto}
+  #home .about-layout{max-width:836px;justify-content:space-between;gap:clamp(28px,4vw,56px)}
+}
+@media(max-width:700px){
+  #home .about-copy .about-intro{margin-bottom:16px}
+  #home .about-copy p:not(.about-intro){font-size:16px}
+}
