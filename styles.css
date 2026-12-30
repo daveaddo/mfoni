@@ -122,7 +122,6 @@ body:has(.site-nav) .photo:nth-child(n){margin-top:0}
 #home .about-copy p:not(.about-intro){font-size:17px;line-height:1.65;letter-spacing:0;margin:0 0 16px;max-width:48ch;color:#565652}
 #home .about-copy p:last-child{margin-bottom:0}
 @media(min-width:701px){
-  #home .about .section-head h2{width:100%;max-width:836px;margin-inline:auto}
   #home .about-layout{max-width:836px;justify-content:space-between;gap:clamp(28px,4vw,56px)}
 }
 @media(max-width:700px){
