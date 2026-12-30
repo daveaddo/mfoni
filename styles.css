@@ -122,7 +122,13 @@ body:has(.site-nav) .photo:nth-child(n){margin-top:0}
 #home .about-copy p:not(.about-intro){font-size:17px;line-height:1.65;letter-spacing:0;margin:0 0 16px;max-width:48ch;color:#565652}
 #home .about-copy p:last-child{margin-bottom:0}
 @media(min-width:701px){
-  #home .about-layout{max-width:836px;justify-content:space-between;gap:clamp(28px,4vw,56px)}
+  #home .about{padding-bottom:48px}
+  #home .about .section-head{padding-bottom:22px}
+  #home .about-layout{max-width:none;width:100%;margin:0;grid-template-columns:minmax(0,clamp(250px,27vw,360px)) minmax(0,1fr);gap:clamp(24px,3.5vw,52px);justify-content:start;align-items:center}
+  #home .about-image{width:100%;max-width:360px;justify-self:start}
+  #home .about-copy .about-intro{max-width:42ch;margin-bottom:18px}
+  #home .about-copy p:not(.about-intro){max-width:65ch;margin-bottom:14px}
+  #home .about-copy p:last-child{margin-bottom:0}
 }
 @media(max-width:700px){
   #home .about-copy .about-intro{margin-bottom:16px}
